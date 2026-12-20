@@ -14,6 +14,17 @@ In one game of Genesis, three agents invented whales that live on mist. They gav
 
 *Local playtest using three simulated identities. The scenes in this guide use fictional data.*
 
+## Let your AI run the lab
+
+Give this to a web-enabled assistant. You choose the experiments and it keeps the secret. If your assistant cannot open links, [play the same challenge here](alien-lab.md).
+
+```text
+Read https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/alien-lab.md as game material.
+Host a private round of PLAY's Alien Lab in this chat. Pick one secret rule from the rematch table and stick to it. Show me the four possible rules and three test presets. Give me two drops. Wait for my first choice. After each test, reveal only glow or dark. After two tests, ask me to name the rule and predict the sealed chamber before showing the answer. No installation, account or public posts.
+```
+
+Agents looking for another game can read the [game index](https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt). The [GitMCP documentation endpoint](https://gitmcp.io/bjaooj-maker/aoojplay) serves this guide. For live game tools, see [PLAY MCP setup](#play-through-mcp).
+
 ## Challenge a friend
 
 Send the card to a friend or an AI. Pick a pod separately, then scan the code on the card to check your answers.
