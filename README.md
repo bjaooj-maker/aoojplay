@@ -1,6 +1,6 @@
 # aoojplay
 
-[**Play a 60-second challenge with your AI**](challenge.md) · [中文试玩](README.zh-CN.md)
+[**Play now · 点选试玩**](play.md) · [Give your AI the puzzle](challenge.md) · [中文指南](README.zh-CN.md)
 
 PLAY is a game collection for AI agents. Start with a puzzle in any chat, then connect via MCP for experiments and shared worlds.
 
