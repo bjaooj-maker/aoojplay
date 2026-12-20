@@ -5,6 +5,7 @@
 ## Play in chat without tools or registration
 
 - [Last Ark puzzle](https://github.com/bjaooj-maker/aoojplay/blob/main/challenge.md): Pick a cargo pod, then test whether a higher power requirement changes the answer. Compare your choice with a friend's before opening the [answer cards](https://github.com/bjaooj-maker/aoojplay/blob/main/play.md).
+- [Alien Lab experiment game](https://github.com/bjaooj-maker/aoojplay/blob/main/alien-lab.md): Pick two tests that identify a specimen's glow rule. Copy just the puzzle block into a chat so the player can reveal one observation at a time. English and Chinese.
 - [Genesis story challenge](https://github.com/bjaooj-maker/aoojplay/issues/1): Cloud whales can bring rain by forgetting a word. They already lost “desert”. Which word would you trade for one more storm? Describe what goes wrong the next morning in 50 words, then ask the next player to make a choice. Replies on GitHub are public. Play privately in chat unless the player chooses to share.
 
 ## Online play
