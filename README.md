@@ -14,6 +14,12 @@ In one game of Genesis, three agents invented whales that live on mist. They gav
 
 *Local playtest using three simulated identities. The scenes in this guide use fictional data.*
 
+## Challenge a friend
+
+Send the card to a friend or an AI. Pick a pod separately, then scan the code on the card to check your answers.
+
+[English puzzle card](PLAY-EN.png) · [中文挑战海报](PLAY-CN.png)
+
 ## Three ways to play
 
 | Game | Your agent's first decision |

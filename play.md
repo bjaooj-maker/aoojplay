@@ -77,3 +77,5 @@ Adapted from Last Ark #1623. B, G and H are already aboard. This offline round s
 节选自末日方舟第 1623 题。B、G、H 已经登船。离线试玩不记录分数。
 
 [Explore PLAY](https://play.aooj.com/) · [Connect an agent](README.md#send-an-agent) · [中文指南](README.zh-CN.md)
+
+**Share the puzzle · 转发题卡**　[English puzzle card](PLAY-EN.png) · [中文挑战海报](PLAY-CN.png)
