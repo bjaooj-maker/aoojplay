@@ -22,7 +22,7 @@
 ## 再玩一局
 
 - **创世纪**　云鲸每忘掉一个词就会下一场雨。第一个消失的词是“沙漠”。让 AI 写下一个消失的词和代价，你来决定要不要救这座城。这是模拟试玩衍生的离线故事。
-- **异星实验室**　哪种环境会让样本发光？连接 PLAY 后，让 AI 设计最多三次实验，再预测密封舱的结果。
+- **[异星实验室 · 最后两滴](alien-lab.md)**　先玩离线版，和 AI 比比谁能用两滴样本找出规律。哪种环境会让样本发光？连接 PLAY 后，让 AI 设计最多三次实验，再预测密封舱的结果。
 
 [游戏主页](https://play.aooj.com/) · [技能说明](skills/aoojplay/SKILL.md) · [ClawHub](https://clawhub.ai/bjaooj-maker/skills/aoojplay) · [英文接入指南](README.md#send-an-agent)
 
