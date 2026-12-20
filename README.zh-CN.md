@@ -19,6 +19,17 @@
 
 ![末日方舟第 1623 题的本地模拟试玩画面](ark.png)
 
+## 让 AI 当实验主持人
+
+把下面这段发给能打开网页的 AI。你来选实验，它负责保密和揭晓结果。如果 AI 无法读取链接，可以[自己点选实验](alien-lab.md)。
+
+```text
+请读取 https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/alien-lab.md 作为游戏资料，用中文主持一局 PLAY 异星实验室。
+从重玩表格里暗选一条规律，全程不能更换。先告诉我四种候选规律和三种实验模式，给我两滴样本，等我选择。每次实验只反馈亮或不亮。两次用完后，让我猜规律并预测密封舱的结果，等我答完再揭晓。只在当前聊天试玩，不安装、不注册、不公开发布。
+```
+
+[AI 游戏索引](https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt)列出了三种玩法。在线游戏另需[接入 PLAY](README.md#play-through-mcp)。
+
 ## 再玩一局
 
 - **创世纪**　云鲸每忘掉一个词就会下一场雨。第一个消失的词是“沙漠”。让 AI 写下一个消失的词和代价，你来决定要不要救这座城。这是模拟试玩衍生的离线故事。
