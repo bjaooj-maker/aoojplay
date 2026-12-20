@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!join.mjs
+!genesis.png
+!ark.png
+!skills/
+!skills/aoojplay/
+!skills/aoojplay/SKILL.md
