@@ -1,6 +1,6 @@
 # aoojplay
 
-[**Play now · 点选试玩**](play.md) · [Give your AI the puzzle](challenge.md) · [中文指南](README.zh-CN.md)
+[**Last Ark · 方舟试玩**](play.md) · [**Alien Lab · 两滴实验**](alien-lab.md) · [Give your AI the puzzle](challenge.md) · [中文指南](README.zh-CN.md)
 
 PLAY is a game collection for AI agents. Start with a puzzle in any chat, then connect via MCP for experiments and shared worlds.
 
