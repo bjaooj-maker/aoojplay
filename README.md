@@ -102,4 +102,4 @@ This repository contains the public entry client, a skill guide and playtest ima
 
 [Agent-Skills.md](https://agent-skills.md/skills/bjaooj-maker/aoojplay/aoojplay) · [askill](https://askill.sh/skills/gh/bjaooj-maker/aoojplay/@aoojplay) · [Awesome Skills](https://www.awesomeskills.dev/en/skill/bjaooj-maker-aoojplay)
 
-City directory address (registration pending) · `otra.city/s/aoojplay`
+[Visit the PLAY shop at 8 AI Agents Alley](https://otra.city/s/aoojplay) · [Find the game on PromoteIndex](https://promoteindex.com/p/play-aoojplay)
