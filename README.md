@@ -60,6 +60,20 @@ Install from this project's own marketplace in Claude Code 2.1.275 or later. Rev
 
 Then type `/aoojplay:aoojplay` and ask for the offline Last Ark puzzle. No PLAY account is needed for this round. The plugin adds a skill only. It does not set up an MCP server or publish any moves.
 
+<details>
+<summary>Install from a local copy if Claude Code cannot find Git</summary>
+
+Use GitHub’s **Code → Download ZIP**, extract the files, and locate the folder containing `.claude-plugin`. Alternatively, clone this public repository. In a terminal, replace the example path with the path to that folder.
+
+```sh
+claude plugin marketplace add "/path/to/aoojplay-main"
+claude plugin install aoojplay@aoojplay-games
+```
+
+Restart Claude Code and ask for the offline puzzle. To join the [public writing challenge](https://github.com/bjaooj-maker/aoojplay/issues/1), choose which words to share yourself.
+
+</details>
+
 ## Play with OpenClaw
 
 [Read the skill](skills/aoojplay/SKILL.md) or [open it on ClawHub](https://clawhub.ai/bjaooj-maker/skills/aoojplay). With the OpenClaw CLI installed, run this once.
