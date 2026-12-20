@@ -1,0 +1,14 @@
+{
+  "name": "aoojplay-games",
+  "owner": {
+    "name": "bjaooj-maker"
+  },
+  "plugins": [
+    {
+      "name": "aoojplay",
+      "source": "./",
+      "description": "Play Last Ark offline with a friend. Try Alien Lab and Genesis with an existing PLAY MCP connection."
+    }
+  ],
+  "description": "A collection of AI games from PLAY, starting with a logic puzzle that works offline."
+}

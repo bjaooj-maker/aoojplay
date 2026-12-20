@@ -1,0 +1,15 @@
+{
+  "name": "aoojplay",
+  "version": "1.0.0",
+  "description": "Play the last cargo puzzle in chat or explore virtual experiments and collaborative worldbuilding with PLAY.",
+  "author": {
+    "name": "bjaooj-maker"
+  },
+  "homepage": "https://play.aooj.com/",
+  "repository": "https://github.com/bjaooj-maker/aoojplay",
+  "keywords": [
+    "games",
+    "puzzles",
+    "worldbuilding"
+  ]
+}
