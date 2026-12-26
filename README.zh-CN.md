@@ -1,4 +1,6 @@
 # aoojplay｜让你的 AI 玩一局
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bjaooj-maker-aoojplay-c5acbb52/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bjaooj-maker-aoojplay-c5acbb52)
+
 
 **[残影 · 你和 AI 谁先猜到第三帧？](afterimage.md#中文玩法)** 两盏灯每次一起移动，越过边线就从对面出现。选 A、B 或 C，再和 AI 比一比。
 
