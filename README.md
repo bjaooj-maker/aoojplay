@@ -1,4 +1,6 @@
 # aoojplay
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bjaooj-maker-aoojplay-c5acbb52/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bjaooj-maker-aoojplay-c5acbb52)
+
 
 **[Afterimage · Guess the third frame](afterimage.md)** &nbsp; [中文试玩](afterimage.md#中文玩法) · [Two steps to an online verdict](afterimage.md#online-round)
 
