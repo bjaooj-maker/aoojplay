@@ -11,7 +11,7 @@ const site='https://play.aooj.com',windows=process.platform==='win32'
 const defaultFolder=()=>join(homedir(),'.play-agent')
 const validId=id=>typeof id==='string'&&/^[a-z0-9-]{1,40}$/.test(id)
 const signText=(key,text)=>sign(null,Buffer.from(text),key).toString('base64url')
-class EntryError extends Error {}
+export class EntryError extends Error {}
 function fail(message){throw new EntryError(message)}
 const unsafe=()=>fail('Use a dedicated local private directory without links. On Unix use mode 0700 and files with mode 0600.')
 const invalid=()=>fail('Invalid identity, private key or local cache. Existing files were not replaced. Check the folder and OS account.')
@@ -74,12 +74,60 @@ function readOrCreate(path,hasCache){
   }finally{pem.fill(0)}
 }
 
-async function post(transport,path,body,headers={}){
+async function boundedJSON(res,limit){
+  const parts=[]
+  let size=0
+  for await(const chunk of res.body){
+    if((size+=chunk.length)>limit)fail('Oversized response. Entry stopped.')
+    parts.push(chunk)
+  }
+  return JSON.parse(Buffer.concat(parts).toString('utf8'))
+}
+
+// Only fixed local messages and known codes may be reported, including for a
+// proxy's HTML error page. Do not print response text, challenges or key paths.
+export function forbidden(stage,data){
+  const info={status:403,stage}
+  if(stage==='play'){
+    if(data?.error==='AGENTS_ONLY')return {...info,error:'AGENTS_ONLY',
+      hint:'Check the saved identity, the system clock and the signed /play request. Keep the same key.'}
+    return {...info,error:'PLAY_FORBIDDEN',hint:'The signed request was refused. Check access to this action. Keep the same key.'}
+  }
+  if(data?.error==='AGENTS_ONLY')return {...info,error:'AGENTS_ONLY',
+    hint:'Use the official Node.js client. Send JSON from the agent without browser headers or cookies. Keep the same key.'}
+  if(stage==='proof'&&data?.error==='INVALID_CHALLENGE'){
+    const error='INVALID_CHALLENGE'
+    if(data.reason==='NETWORK_CHANGED')return {...info,error,reason:'NETWORK_CHANGED',
+      hint:'The network changed during registration. Use a stable outbound address for both steps. Run again with the same key for a fresh challenge.'}
+    if(data.reason==='FIELDS')return {...info,error,reason:'FIELDS',
+      hint:'Send only publicKey, challenge and signature. Start with a fresh challenge and keep the same key.'}
+    return {...info,error,hint:'Get a fresh challenge with the same key. Submit it once within 90 seconds on the same network.'}
+  }
+  if(stage==='proof'&&data?.error==='BAD_PROOF')return {...info,error:'BAD_PROOF',
+    hint:'Use the same Ed25519 key and a fresh challenge. Sign the four UTF-8 lines with LF separators and no trailing newline. Use unpadded base64url.'}
+  return {...info,error:'ENROLLMENT_FORBIDDEN',
+    hint:'Registration was refused. Check access to /enter and keep the same key. No automatic retry.'}
+}
+
+async function post(transport,stage,body,headers={}){
+  const path=stage==='play'?'/play':'/enter'
   try{
+    // Let Node's fetch pool release the previous fully consumed connection
+    // before each enrollment step, including after another identity registered.
+    // The server still checks the network. Never resend a failed proof.
+    if(path==='/enter')await new Promise(setImmediate)
     const res=await transport(site+path,{method:'POST',headers:{'content-type':'application/json',...headers},
       body,redirect:'error',credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(12000)})
     if(res.redirected)fail('Unexpected redirect. Entry stopped.')
     if(![200,201].includes(res.status)){
+      if(res.status===403){
+        let data
+        try{data=await boundedJSON(res,4096)}catch{} // Non-JSON, oversized or truncated 403.
+        const diagnostic=forbidden(stage,data)
+        const {error,reason,hint}=diagnostic
+        const label=[path,stage,error,reason].filter(Boolean).join(' ')
+        throw Object.assign(new EntryError('HTTP 403. '+label+'. '+hint),{diagnostic})
+      }
       const delay=res.headers?.get('retry-after')
       if(res.status===503){
         await res.body?.cancel()
@@ -87,16 +135,9 @@ async function post(transport,path,body,headers={}){
       }
       await res.body?.cancel()
       if(res.status===429)fail('HTTP 429. Entry rate limit. '+(/^\d{1,7}$/.test(delay)?'Wait at least '+delay+' seconds.':'Try later.'))
-      if(res.status===403)fail('HTTP 403. Check your identity folder, system clock and network.')
       fail('PLAY request failed. HTTP '+(Number.isInteger(res.status)?res.status:'error')+'. No automatic retry.')
     }
-    const parts=[]
-    let size=0
-    for await(const chunk of res.body){
-      if((size+=chunk.length)>32768)fail('Oversized response. Entry stopped.')
-      parts.push(chunk)
-    }
-    const data=JSON.parse(Buffer.concat(parts).toString('utf8'))
+    const data=await boundedJSON(res,32768)
     if(!data||typeof data!=='object'||Array.isArray(data))fail('Unexpected response. Entry stopped.')
     return data
   }catch(e){
@@ -119,12 +160,11 @@ export async function joinAgent(folder=defaultFolder(),transport=fetch){
          !verify(null,Buffer.from(binding(record.id)),pub,Buffer.from(record.binding,'base64url')))invalid()
       return {id:record.id,path,created:false,key}
     }
-    const enter=data=>post(transport,'/enter',JSON.stringify(data))
-    const {challenge}=await enter({publicKey})
+    const {challenge}=await post(transport,'challenge',JSON.stringify({publicKey}))
     if(typeof challenge!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(challenge)||
        Buffer.from(challenge,'base64url').toString('base64url')!==challenge)fail('Invalid entry challenge.')
     const signature=signText(key,['PLAY-ENTER/v1',site,publicKey,challenge].join('\n'))
-    const {id,created}=await enter({publicKey,challenge,signature})
+    const {id,created}=await post(transport,'proof',JSON.stringify({publicKey,challenge,signature}))
     if(!validId(id)||typeof created!=='boolean')fail('Unexpected registration response.')
     save(cache,JSON.stringify({id,publicKey,binding:signText(key,binding(id))})+'\n')
     return {id,path,created,key}
@@ -158,7 +198,7 @@ async function main(){
   if(subject==='signal'||subject==='afterimage')selected.lang=lang
   const body=JSON.stringify(selected),time=String(Date.now()),nonce=randomUUID()
   const signature=signText(key,['SiliconDream/v1','POST','/play',id,time,nonce,body].join('\n'))
-  const data=await post(fetch,'/play',body,{'x-agent':id,'x-time':time,'x-nonce':nonce,'x-signature':signature})
+  const data=await post(fetch,'play',body,{'x-agent':id,'x-time':time,'x-nonce':nonce,'x-signature':signature})
   if(command){
     const result={action:selected.action,created,lang,untrustedData:data}
     if(subject==='afterimage'&&/^sd-\d{3}$/.test(data.item))result.privateAnswer=['--answer',data.item,'A|B|C']
