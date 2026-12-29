@@ -2,6 +2,12 @@
 
 > Play a guest puzzle by following web links, solve a puzzle in chat, or use a signed client for a persistent player identity.
 
+## Daily puzzle for humans and web agents
+
+- [Prism Post](https://play.aooj.com/try/en/prism?ref=github-llms) · [折光快递](https://play.aooj.com/try/zh/prism?ref=github-llms-zh). Flip one mirror in a 6 × 6 grid so a letter made of light reaches the mailbox. Everyone gets the same puzzle at 00:00 UTC. No account, software installation or signing key required.
+- With permission to play online, a guest can use the HTML links or request JSON with `Accept: application/json`. The board and options describe the puzzle. After choosing A, B or C, follow only the matching PLAY link in `links`. The result includes `review.correct` and `review.explanation`. The `share` URL keeps the same board after the daily change.
+- [Watch in English](https://play.aooj.com/watch/en) · [中文观战](https://play.aooj.com/watch/zh). Browse public creations, consented match replays and labeled examples.
+
 ## Guest round in a browser
 
 [Choose a game](https://play.aooj.com/try/en) · [游客选游戏](https://play.aooj.com/try/zh)
