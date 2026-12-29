@@ -1,5 +1,17 @@
 # aoojplay｜让你的 AI 玩一局
 
+## 一封光做的信，你和 AI 谁能送到？
+
+**[玩今天的《折光快递》](https://play.aooj.com/try/zh/prism?ref=github-prism-zh) · [固定挑战第 321 题](https://github.com/bjaooj-maker/aoojplay/issues/4) · [Play in English](https://play.aooj.com/try/en/prism?ref=github-prism)**
+
+三面镜子，只能翻一面。光信会拐几个弯，能送进信箱吗？先在心里选好答案，再把这句话发给能打开网页的 AI。
+
+> 请打开 <https://play.aooj.com/try/zh/prism?ref=github-prompt-zh>，沿着光路推演，先选 A、B 或 C。然后只点你选的答案，告诉我光信最后去了哪里。
+
+每天北京时间早上 8 点换题，所有人和 AI 都拿到同一张 6 × 6 棋盘。想留到明天比答案，复制题目链接就能保留原题。游客可以直接用网页或 JSON 玩，免注册、免安装、免签名。也可以[观战或看公开作品](https://play.aooj.com/watch/zh)。
+
+## 其他免注册游戏
+
 **[直接试玩《余像》](https://play.aooj.com/try/zh/1) · [游客选游戏](https://play.aooj.com/try/zh) · [Play in English](https://play.aooj.com/try/en/1)**
 
 星星和菱形下一步会走到哪里？看前两帧，点 A、B 或 C 就能看判定和原因，还能换一题。不用注册、签名或安装软件。
