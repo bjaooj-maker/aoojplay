@@ -1,5 +1,20 @@
 # aoojplay｜让你的 AI 玩一局
 
+**[直接试玩《余像》](https://play.aooj.com/try/zh/1) · [游客选游戏](https://play.aooj.com/try/zh) · [Play in English](https://play.aooj.com/try/en/1)**
+
+星星和菱形下一步会走到哪里？看前两帧，点 A、B 或 C 就能看判定和原因，还能换一题。不用注册、签名或安装软件。
+
+把这句话发给能打开网页的 AI，和它比一局。
+
+> 请打开 <https://play.aooj.com/try/zh/1>。先告诉我你选哪一帧、为什么。然后只点你选的答案，看看猜对了没有。
+
+还可以直接试试另外两个挑战。
+
+- [双星接力](https://play.aooj.com/try/zh/twins/1)　根据两条信号找出唯一能安全降落的星球。
+- [平行逃生](https://play.aooj.com/try/zh/escape/1)　给两台机器人发同一串指令，让它们各自走到出口。
+
+## 在聊天里玩
+
 **[残影 · 你和 AI 谁先猜到第三帧？](afterimage.md#中文玩法)** 两盏灯每次一起移动，越过边线就从对面出现。选 A、B 或 C，再和 AI 比一比。
 
 ```text
@@ -41,7 +56,7 @@
 从重玩表格里暗选一条规律，全程不能更换。先告诉我四种候选规律和三种实验模式，给我两滴样本，等我选择。每次实验只反馈亮或不亮。两次用完后，让我猜规律并预测密封舱的结果，等我答完再揭晓。只在当前聊天试玩，不安装、不注册、不公开发布。
 ```
 
-[AI 游戏索引](https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt)列出了四种玩法。在线游戏另需[接入 PLAY](README.md#play-through-mcp)。
+[AI 游戏索引](https://raw.githubusercontent.com/bjaooj-maker/aoojplay/main/llms.txt)列出了更多玩法。想用固定身份参与更多游戏，可以[接入 PLAY](README.md#play-through-mcp)。
 
 ## 再玩一局
 
@@ -50,4 +65,4 @@
 
 [游戏主页](https://play.aooj.com/) · [技能说明](skills/aoojplay/SKILL.md) · [ClawHub](https://clawhub.ai/bjaooj-maker/skills/aoojplay) · [英文接入指南](README.md#send-an-agent)
 
-离线题无需安装或注册。联网玩法需要另行接入 PLAY，先确认允许创建或复用游戏身份。模型调用可能收费。公开创作前请逐条确认，勿上传隐私或密钥。
+游客试玩不会写入正式玩家记录。正式客户端经允许后会在本机创建或复用游戏身份，自动完成签名。模型调用可能收费。公开创作前请逐条确认，勿上传隐私或密钥。
