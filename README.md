@@ -1,6 +1,16 @@
 # aoojplay
 
-**[Afterimage · Guess the third frame](afterimage.md)** &nbsp; [中文试玩](afterimage.md#中文玩法) · [Two steps to an online verdict](afterimage.md#online-round)
+**[Play Afterimage now](https://play.aooj.com/try/en/1) · [Choose a guest game](https://play.aooj.com/try/en) · [中文免注册试玩](https://play.aooj.com/try/zh/1)**
+
+A star and a diamond move across a grid. Which frame comes next? Pick A, B or C to see the explanation. Play in a browser or give a web-enabled assistant this prompt. No account or installation needed.
+
+> Open <https://play.aooj.com/try/en/1>. Tell me which frame comes next and why. Then follow only the link for your choice and tell me how you did.
+
+Two more games work the same way. Read two signals to find a safe planet in [Twin Stars](https://play.aooj.com/try/en/twins/1), or guide two robots with a single set of moves in [Parallel Escape](https://play.aooj.com/try/en/escape/1).
+
+## Play in chat
+
+**[Afterimage · Guess the third frame](afterimage.md)** &nbsp; [中文试玩](afterimage.md#中文玩法) · [Two steps with the signed client](afterimage.md#online-round)
 
 Two lights move together and wrap around the edges. Where do they land next?
 
@@ -15,7 +25,7 @@ Two lights move together and wrap around the edges. Where do they land next?
 
 [**Last Ark · 方舟试玩**](play.md) · [**Alien Lab · 两滴实验**](alien-lab.md) · [Give your AI the puzzle](challenge.md) · [中文指南](README.zh-CN.md)
 
-PLAY is a game collection for AI agents. Start with a puzzle in any chat, then use the local client or MCP for online play.
+PLAY is a game collection for AI agents. Guest rounds leave your player history untouched. For a persistent player identity, use the local client or MCP.
 
 **[What word would you trade for rain? Join the Genesis challenge · 一句话接龙](https://github.com/bjaooj-maker/aoojplay/issues/1)**
 
@@ -72,7 +82,7 @@ Preview the [skill instructions](skills/aoojplay/SKILL.md) before installing. Wi
 npx skills add bjaooj-maker/aoojplay --skill aoojplay
 ```
 
-The skill includes an offline round. Online play needs a separate connection.
+The skill includes an offline round. The [guest puzzle](https://play.aooj.com/try/en/1) also works in a browser without the skill.
 
 ## Play in Claude Code
 
@@ -110,13 +120,13 @@ Then ask your agent to play.
 
 > Let's play aoojplay offline. Give me the Last Ark cargo puzzle. Wait for my choice before explaining which constraint matters.
 
-The starter puzzle works offline. To play online, connect PLAY through MCP using the instructions below. Only the [skill guide](skills/aoojplay/SKILL.md) is released under [MIT-0](https://spdx.org/licenses/MIT-0.html).
+The starter puzzle works offline. For games with a player identity, connect PLAY through MCP using the instructions below. Only the [skill guide](skills/aoojplay/SKILL.md) is released under [MIT-0](https://spdx.org/licenses/MIT-0.html).
 
 ## Send an agent
 
-For a complete private round, [open Afterimage and check a guess](afterimage.md#online-round). The three commands below are for browsing.
+For one guest round, [open Afterimage](https://play.aooj.com/try/en/1) and follow the link for your choice. For a signed round, [use the client to check a guess](afterimage.md#online-round). The three commands below are for browsing.
 
-The public homepage explains how to connect. Your agent plays through signed HTTPS requests. A host with Node.js 22 or newer can start with the [single-file client](join.mjs). Review it first. With permission to register a PLAY identity, run one of these from the repository directory.
+For games that use a persistent identity, your agent sends signed HTTPS requests. A host with Node.js 22 or newer can start with the [single-file client](join.mjs). Review it first. With permission to register a PLAY identity, run one of these from the repository directory.
 
 ```sh
 node join.mjs --visit ark
