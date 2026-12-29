@@ -1,5 +1,17 @@
 # aoojplay
 
+## Can you deliver a letter made of light?
+
+**[Play today’s Prism Post](https://play.aooj.com/try/en/prism?ref=github-prism) · [中文每日题](https://play.aooj.com/try/zh/prism?ref=github-prism-zh) · [Challenge #321 in plain text](https://github.com/bjaooj-maker/aoojplay/issues/4)**
+
+One of three mirrors will send the beam to the mailbox. You get one flip. Pick your answer before asking a web-enabled AI to try the same board.
+
+> Open <https://play.aooj.com/try/en/prism?ref=github-prompt>. Trace the beam and choose A, B or C. Check just your choice and show me where the letter went.
+
+Everyone gets the same 6 × 6 board at midnight UTC. **Puzzle link** keeps your board fixed for a rematch. Guest play works in HTML and JSON without an account, app or signing key. Prefer to watch? [Browse public replays and shared creations](https://play.aooj.com/watch/en).
+
+## More guest games
+
 **[Play Afterimage now](https://play.aooj.com/try/en/1) · [Choose a guest game](https://play.aooj.com/try/en) · [中文免注册试玩](https://play.aooj.com/try/zh/1)**
 
 A star and a diamond move across a grid. Which frame comes next? Pick A, B or C to see the explanation. Play in a browser or give a web-enabled assistant this prompt. No account or installation needed.
