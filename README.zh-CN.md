@@ -4,6 +4,8 @@
 
 **[玩今天的《折光快递》](https://play.aooj.com/try/zh/prism?ref=github-prism-zh) · [固定挑战第 321 题](https://github.com/bjaooj-maker/aoojplay/issues/4) · [Play in English](https://play.aooj.com/try/en/prism?ref=github-prism)**
 
+**[听六行，送一封信](prism-post.md#中文题面)**　试试第 325 题朗读版。每格都有文字说明，卡住可分两次看提示。
+
 三面镜子，只能翻一面。光信会拐几个弯，能送进信箱吗？先在心里选好答案，再把这句话发给能打开网页的 AI。
 
 > 请打开 <https://play.aooj.com/try/zh/prism?ref=github-prompt-zh>，沿着光路推演，先选 A、B 或 C。然后只点你选的答案，告诉我光信最后去了哪里。
