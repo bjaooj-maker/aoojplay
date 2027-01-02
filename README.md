@@ -4,6 +4,8 @@
 
 **[Play today’s Prism Post](https://play.aooj.com/try/en/prism?ref=github-prism) · [中文每日题](https://play.aooj.com/try/zh/prism?ref=github-prism-zh) · [Challenge #321 in plain text](https://github.com/bjaooj-maker/aoojplay/issues/4)**
 
+**[Play board 325 by ear](prism-post.md)** · Six spoken rows, two optional hints, no punctuation to decode. [中文朗读版](prism-post.md#中文题面)
+
 One of three mirrors will send the beam to the mailbox. You get one flip. Pick your answer before asking a web-enabled AI to try the same board.
 
 > Open <https://play.aooj.com/try/en/prism?ref=github-prompt>. Trace the beam and choose A, B or C. Check just your choice and show me where the letter went.
