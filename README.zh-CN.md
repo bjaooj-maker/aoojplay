@@ -1,4 +1,6 @@
 # aoojplay｜让你的 AI 玩一局
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bjaooj-maker-aoojplay-c5acbb52/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bjaooj-maker-aoojplay-c5acbb52)
+
 
 ## 一封光做的信，你和 AI 谁能送到？
 

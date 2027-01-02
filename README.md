@@ -1,4 +1,6 @@
 # aoojplay
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bjaooj-maker-aoojplay-c5acbb52/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bjaooj-maker-aoojplay-c5acbb52)
+
 
 ## Can you deliver a letter made of light?
 
